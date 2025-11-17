@@ -1,0 +1,106 @@
+.wrapper{
+  position:absolute; /*absolute fait rétrécir l'el pour envelopper le contenu et lui fais sortir du flow normal du doc */
+  width:400px;
+  height:620px;
+  top:105px;
+  left:50%;
+  transform: translateX(-50%);
+  border-radius: 15px;
+  box-shadow: 2px 1px 2px 2px rgba(0,0,0,0.1); /*c'est rgb + alpha=opacité*/
+  background-color: rgba(255,255,255,0.2);
+  padding:20px;
+  display:flex;
+  align-items:center;
+  justify-content: center;
+  flex-direction: column;
+  color:whitesmoke;
+  font-family:Arial,sans-serif ;
+}
+.header{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  bottom:15px;
+
+}
+.city-name{
+  font-size: 2rem; 
+}
+
+.temperature{
+  width:fit-content;
+  font-size:2.5rem;
+  font-weight: bold;
+}
+.condition{
+  width:fit-content;
+  font-size:1.3rem;
+  position:relative;
+  bottom: 15px;
+}
+.weather-details,
+.forecast-content{
+  display:flex;
+  width:400px;
+  justify-content:space-around;
+}
+.forecast-section{
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin-top: 20px;
+  padding-top:20px;
+  /*
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  */
+}
+.data{
+  position: relative;
+  left:50%;
+  transform: translateX(-50%);
+  width:fit-content;
+  font-weight:bold;
+}
+.forecast-header{
+  position: relative;
+  left:120px;
+  font-weight:bold;
+  font-size:1.5rem;
+}
+.search-input{
+  position: relative;
+  bottom:50px;
+  border-radius: 5px 0 0 5px;
+  height:30px;
+  width:200px;
+  background-color:rgba(255,255,255,0.3);
+  border:2px rgba(255,255,255,0) solid;
+  padding-left:15px;
+  color:white;
+  outline:none;
+  font-weight:bold;
+}
+.search-input::placeholder{
+  color:rgba(255,255,255,0.7)
+}
+.search-button{
+  font-weight:bold;
+  position:relative;
+  bottom:50px;
+  border-radius: 0 5px 5px 0 ;
+  height:37px;
+  background-color:#3b82f6;
+  border:3px #3b82f6 solid;
+  transition: 0.3s ease-in;
+ color:white;
+}
+.search-button:hover{
+  color:#3b82f6;
+  background-color: rgba(255,255,255,0.7);
+}
+.search-input:focus{
+  border-color: white;
+}
